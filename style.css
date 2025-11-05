@@ -1,0 +1,16 @@
+body {
+    background-color: orange;
+    margin: auto 30%;
+}
+
+
+.checked {
+    text-decoration: line-through;
+    color: #555;
+}
+
+ul li {
+    display: flex;
+    gap: 80px;
+    
+}
